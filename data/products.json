@@ -1,0 +1,392 @@
+[
+  {
+    "id": "dior-lip-romand",
+    "category": "beauty",
+    "original": { "name": "디올 어딕트 립 맥시마이저", "brand": "Dior", "price": 45000, "image": "💄" },
+    "dupe": { "name": "쥬시 래스팅 틴트", "brand": "롬앤", "price": 9900, "image": "💋" },
+    "similarity": 88,
+    "qualityScore": 85,
+    "views": 3420,
+    "description": "촉촉한 글로시 마감과 플럼핑 효과가 유사. 지속력은 롬앤이 오히려 우수하다는 평가."
+  },
+  {
+    "id": "chanel-foundation-clio",
+    "category": "beauty",
+    "original": { "name": "샤넬 레 베쥬 파운데이션", "brand": "Chanel", "price": 82000, "image": "🧴" },
+    "dupe": { "name": "킬커버 파운웨어 쿠션", "brand": "클리오", "price": 24900, "image": "🧴" },
+    "similarity": 82,
+    "qualityScore": 80,
+    "views": 2890,
+    "description": "세미매트 마감감이 유사하며 커버력도 준수. 지속력 면에서 큰 차이 없음."
+  },
+  {
+    "id": "mac-lipstick-wakemake",
+    "category": "beauty",
+    "original": { "name": "MAC 리스틱 러시안 레드", "brand": "MAC", "price": 38000, "image": "💄" },
+    "dupe": { "name": "립페인트 [매트]", "brand": "웨이크메이크", "price": 12900, "image": "💄" },
+    "similarity": 85,
+    "qualityScore": 83,
+    "views": 2150,
+    "description": "클래식 레드 컬러가 거의 동일. 매트 마감 질감도 비슷하며 가성비 탁월."
+  },
+  {
+    "id": "ysl-cushion-missha",
+    "category": "beauty",
+    "original": { "name": "YSL 르 쿠션 엉크르 드 뽀", "brand": "YSL", "price": 78000, "image": "🧴" },
+    "dupe": { "name": "매직쿠션 커버 래스팅", "brand": "미샤", "price": 15900, "image": "🧴" },
+    "similarity": 80,
+    "qualityScore": 78,
+    "views": 1980,
+    "description": "광채 쿠션의 대표적 듀프. 촉촉한 마감감과 자연스러운 커버력이 비슷."
+  },
+  {
+    "id": "tom-ford-eyeshadow-dasique",
+    "category": "beauty",
+    "original": { "name": "톰포드 아이 컬러 쿼드", "brand": "Tom Ford", "price": 128000, "image": "🎨" },
+    "dupe": { "name": "섀도우 팔레트", "brand": "다시크", "price": 34900, "image": "🎨" },
+    "similarity": 78,
+    "qualityScore": 82,
+    "views": 1750,
+    "description": "뉴트럴 톤 배색과 글리터 질감이 유사. 발색력과 블렌딩 모두 만족스러움."
+  },
+  {
+    "id": "lamer-cream-torriden",
+    "category": "beauty",
+    "original": { "name": "라메르 크렘 드 라 메르", "brand": "La Mer", "price": 420000, "image": "🫙" },
+    "dupe": { "name": "다이브인 세럼", "brand": "토리든", "price": 18900, "image": "🫙" },
+    "similarity": 72,
+    "qualityScore": 75,
+    "views": 2650,
+    "description": "깊은 보습력과 피부 장벽 강화 효과가 유사. 가격 대비 성능이 압도적."
+  },
+  {
+    "id": "nike-dunk-abcmart",
+    "category": "fashion",
+    "original": { "name": "나이키 덩크 로우", "brand": "Nike", "price": 139000, "image": "👟" },
+    "dupe": { "name": "코트 스니커즈", "brand": "ABC마트 PB", "price": 39900, "image": "👟" },
+    "similarity": 85,
+    "qualityScore": 72,
+    "views": 4100,
+    "description": "실루엣과 컬러웨이가 거의 동일. 가죽 퀄리티는 차이가 있지만 일상 착용에 충분."
+  },
+  {
+    "id": "arcteryx-discovery",
+    "category": "fashion",
+    "original": { "name": "아크테릭스 베타 자켓", "brand": "Arc'teryx", "price": 750000, "image": "🧥" },
+    "dupe": { "name": "하이커 방수 자켓", "brand": "디스커버리", "price": 199000, "image": "🧥" },
+    "similarity": 75,
+    "qualityScore": 70,
+    "views": 3850,
+    "description": "고어텍스 vs 자체 방수 소재 차이가 있으나, 일상 방수 성능은 충분히 유사."
+  },
+  {
+    "id": "patagonia-topten",
+    "category": "fashion",
+    "original": { "name": "파타고니아 레트로 X 플리스", "brand": "Patagonia", "price": 299000, "image": "🧥" },
+    "dupe": { "name": "보아 플리스 자켓", "brand": "탑텐", "price": 49900, "image": "🧥" },
+    "similarity": 82,
+    "qualityScore": 73,
+    "views": 3200,
+    "description": "보아 플리스 질감과 레트로 디자인이 매우 유사. 보온성도 일상용으로 충분."
+  },
+  {
+    "id": "ralph-lauren-polo-uniqlo",
+    "category": "fashion",
+    "original": { "name": "랄프로렌 폴로 셔츠", "brand": "Ralph Lauren", "price": 165000, "image": "👔" },
+    "dupe": { "name": "드라이 카노코 폴로셔츠", "brand": "유니클로", "price": 29900, "image": "👔" },
+    "similarity": 80,
+    "qualityScore": 76,
+    "views": 2450,
+    "description": "핏과 원단 촉감이 비슷. 로고 차이만 있을 뿐 일상 착용감은 거의 동일."
+  },
+  {
+    "id": "newbalance-530-fila",
+    "category": "fashion",
+    "original": { "name": "뉴발란스 530", "brand": "New Balance", "price": 139000, "image": "👟" },
+    "dupe": { "name": "인터레이션", "brand": "FILA", "price": 69900, "image": "👟" },
+    "similarity": 78,
+    "qualityScore": 74,
+    "views": 1890,
+    "description": "청키한 실루엣과 레트로 무드가 유사. 착화감도 좋은 편."
+  },
+  {
+    "id": "loewe-bag-mango",
+    "category": "fashion",
+    "original": { "name": "로에베 퍼즐 백", "brand": "Loewe", "price": 3900000, "image": "👜" },
+    "dupe": { "name": "기하학 숄더백", "brand": "Mango", "price": 89900, "image": "👜" },
+    "similarity": 73,
+    "qualityScore": 68,
+    "views": 2100,
+    "description": "기하학적 패널 디자인이 유사. 가죽 퀄리티 차이는 있으나 디자인적 만족도 높음."
+  },
+  {
+    "id": "airpods-pro-qcy",
+    "category": "electronics",
+    "original": { "name": "에어팟 프로 2", "brand": "Apple", "price": 359000, "image": "🎧" },
+    "dupe": { "name": "T20", "brand": "QCY", "price": 29900, "image": "🎧" },
+    "similarity": 75,
+    "qualityScore": 70,
+    "views": 5200,
+    "description": "ANC 성능과 음질이 가격 대비 놀라운 수준. 생태계 연동은 부족하나 단독 성능 우수."
+  },
+  {
+    "id": "dyson-airwrap-xiaomi",
+    "category": "electronics",
+    "original": { "name": "다이슨 에어랩", "brand": "Dyson", "price": 699000, "image": "💨" },
+    "dupe": { "name": "헤어 드라이어 스타일러", "brand": "샤오미", "price": 89900, "image": "💨" },
+    "similarity": 72,
+    "qualityScore": 68,
+    "views": 3900,
+    "description": "코안다 효과 기반 스타일링은 유사. 바람세기와 모터 성능에서 차이가 있으나 가성비 최고."
+  },
+  {
+    "id": "dyson-v15-dreame",
+    "category": "electronics",
+    "original": { "name": "다이슨 V15 디텍트", "brand": "Dyson", "price": 1090000, "image": "🧹" },
+    "dupe": { "name": "V16 프로", "brand": "드리미", "price": 399000, "image": "🧹" },
+    "similarity": 82,
+    "qualityScore": 80,
+    "views": 3400,
+    "description": "흡입력 수치상 대등. 레이저 감지 기능까지 유사하며 가성비 면에서 압도적."
+  },
+  {
+    "id": "bose-qc-edifier",
+    "category": "electronics",
+    "original": { "name": "보스 QuietComfort 울트라", "brand": "Bose", "price": 449000, "image": "🎧" },
+    "dupe": { "name": "W820NB Plus", "brand": "에디파이어", "price": 79900, "image": "🎧" },
+    "similarity": 76,
+    "qualityScore": 74,
+    "views": 2800,
+    "description": "ANC 성능 80% 수준, 음질은 충분히 만족스러움. 착용감도 좋은 편."
+  },
+  {
+    "id": "apple-watch-galaxy-watch",
+    "category": "electronics",
+    "original": { "name": "애플워치 울트라 2", "brand": "Apple", "price": 1149000, "image": "⌚" },
+    "dupe": { "name": "갤럭시 워치 FE", "brand": "Samsung", "price": 249000, "image": "⌚" },
+    "similarity": 73,
+    "qualityScore": 75,
+    "views": 2300,
+    "description": "건강 모니터링, 운동 추적 기능 대부분 유사. 안드로이드 유저에게 최적."
+  },
+  {
+    "id": "ipad-galaxy-tab",
+    "category": "electronics",
+    "original": { "name": "아이패드 프로 M4", "brand": "Apple", "price": 1599000, "image": "📱" },
+    "dupe": { "name": "갤럭시탭 S9 FE", "brand": "Samsung", "price": 549000, "image": "📱" },
+    "similarity": 70,
+    "qualityScore": 72,
+    "views": 1950,
+    "description": "필기, 영상 감상 등 일반 사용에는 충분. S펜 기본 포함이 장점."
+  },
+  {
+    "id": "marshall-speaker-edifier",
+    "category": "electronics",
+    "original": { "name": "마샬 액톤 III", "brand": "Marshall", "price": 399000, "image": "🔊" },
+    "dupe": { "name": "QD35", "brand": "에디파이어", "price": 89900, "image": "🔊" },
+    "similarity": 74,
+    "qualityScore": 72,
+    "views": 1650,
+    "description": "레트로 디자인과 따뜻한 음색이 유사. 블루투스 5.3 지원."
+  },
+  {
+    "id": "sony-camera-fuji",
+    "category": "electronics",
+    "original": { "name": "소니 A7C II", "brand": "Sony", "price": 2390000, "image": "📷" },
+    "dupe": { "name": "X-S20", "brand": "Fujifilm", "price": 1499000, "image": "📷" },
+    "similarity": 70,
+    "qualityScore": 78,
+    "views": 1400,
+    "description": "브이로그/일상 촬영용으로 충분. 필름 시뮬레이션이 큰 매력 포인트."
+  },
+  {
+    "id": "ikea-desk-coupang",
+    "category": "furniture",
+    "original": { "name": "이케아 베칸트 전동 데스크", "brand": "IKEA", "price": 799000, "image": "🪑" },
+    "dupe": { "name": "전동 높이조절 데스크", "brand": "쿠팡 자체브랜드", "price": 199000, "image": "🪑" },
+    "similarity": 80,
+    "qualityScore": 74,
+    "views": 3100,
+    "description": "전동 높이조절 기능 동일. 모터 소음과 안정성에서 약간 차이 있으나 가성비 탁월."
+  },
+  {
+    "id": "herman-miller-sihoo",
+    "category": "furniture",
+    "original": { "name": "허먼밀러 에어론", "brand": "Herman Miller", "price": 2100000, "image": "🪑" },
+    "dupe": { "name": "M57 인체공학 의자", "brand": "시호", "price": 289000, "image": "🪑" },
+    "similarity": 72,
+    "qualityScore": 70,
+    "views": 4500,
+    "description": "메쉬 소재와 인체공학 설계가 유사. 장시간 착석 시 허리 지지력 양호."
+  },
+  {
+    "id": "muji-shelf-hanssem",
+    "category": "furniture",
+    "original": { "name": "무인양품 스태킹 쉘프", "brand": "MUJI", "price": 359000, "image": "🗄️" },
+    "dupe": { "name": "모듈 수납 선반", "brand": "한샘", "price": 149000, "image": "🗄️" },
+    "similarity": 78,
+    "qualityScore": 75,
+    "views": 1850,
+    "description": "모듈형 조합 시스템이 유사. 원목 질감은 차이가 있으나 실용성 동일."
+  },
+  {
+    "id": "dyson-fan-xiaomi-fan",
+    "category": "furniture",
+    "original": { "name": "다이슨 퓨어쿨", "brand": "Dyson", "price": 699000, "image": "🌬️" },
+    "dupe": { "name": "스마트 공기청정 선풍기", "brand": "샤오미", "price": 159000, "image": "🌬️" },
+    "similarity": 75,
+    "qualityScore": 72,
+    "views": 2700,
+    "description": "공기청정 + 선풍기 기능 결합. 필터 성능은 약간 떨어지나 기본기 충실."
+  },
+  {
+    "id": "kartell-chair-coupang",
+    "category": "furniture",
+    "original": { "name": "카르텔 마스터즈 체어", "brand": "Kartell", "price": 580000, "image": "🪑" },
+    "dupe": { "name": "디자인 스태킹 체어", "brand": "쿠팡 자체브랜드", "price": 39900, "image": "🪑" },
+    "similarity": 82,
+    "qualityScore": 65,
+    "views": 2200,
+    "description": "독특한 곡선 디자인이 매우 유사. 소재(PP)는 동일하나 마감 차이 존재."
+  },
+  {
+    "id": "sonos-speaker-ikea",
+    "category": "furniture",
+    "original": { "name": "소노스 원 SL", "brand": "Sonos", "price": 299000, "image": "🔊" },
+    "dupe": { "name": "심포니스크 북쉘프 스피커", "brand": "IKEA x Sonos", "price": 129000, "image": "🔊" },
+    "similarity": 85,
+    "qualityScore": 82,
+    "views": 1600,
+    "description": "실제 소노스 기술 기반. 음질 거의 동일하며 인테리어 친화적 디자인."
+  },
+  {
+    "id": "aesop-handwash-granhand",
+    "category": "beauty",
+    "original": { "name": "이솝 레저렉션 핸드워시", "brand": "Aesop", "price": 53000, "image": "🧴" },
+    "dupe": { "name": "핸드워시", "brand": "그란핸드", "price": 18900, "image": "🧴" },
+    "similarity": 80,
+    "qualityScore": 79,
+    "views": 2350,
+    "description": "감성적 패키징과 자연 유래 향이 유사. 보습감도 좋은 편."
+  },
+  {
+    "id": "levis-501-spao",
+    "category": "fashion",
+    "original": { "name": "리바이스 501 오리지널", "brand": "Levi's", "price": 129000, "image": "👖" },
+    "dupe": { "name": "스트레이트 데님", "brand": "SPAO", "price": 39900, "image": "👖" },
+    "similarity": 77,
+    "qualityScore": 71,
+    "views": 1750,
+    "description": "스트레이트 핏 실루엣 유사. 데님 원단 두께감과 색감에서 약간 차이."
+  },
+  {
+    "id": "stanley-tumbler-daiso",
+    "category": "furniture",
+    "original": { "name": "스탠리 퀜처 텀블러", "brand": "Stanley", "price": 55000, "image": "🥤" },
+    "dupe": { "name": "대용량 보온 텀블러", "brand": "다이소", "price": 5000, "image": "🥤" },
+    "similarity": 78,
+    "qualityScore": 65,
+    "views": 5800,
+    "description": "대용량 + 빨대 구조 유사. 보온 성능은 떨어지나 가격이 1/11."
+  },
+  {
+    "id": "gentle-monster-carin",
+    "category": "fashion",
+    "original": { "name": "젠틀몬스터 마마", "brand": "Gentle Monster", "price": 310000, "image": "🕶️" },
+    "dupe": { "name": "뉴진스 라운드", "brand": "카린", "price": 39900, "image": "🕶️" },
+    "similarity": 80,
+    "qualityScore": 74,
+    "views": 3050,
+    "description": "오버사이즈 라운드 프레임이 유사. UV 차단 기능 동일, 무게감 비슷."
+  },
+  {
+    "id": "nespresso-donlim",
+    "category": "electronics",
+    "original": { "name": "네스프레소 버츄오", "brand": "Nespresso", "price": 399000, "image": "☕" },
+    "dupe": { "name": "캡슐 커피머신", "brand": "동림", "price": 59900, "image": "☕" },
+    "similarity": 74,
+    "qualityScore": 68,
+    "views": 2100,
+    "description": "호환 캡슐 사용 가능. 추출 압력은 약간 낮으나 일상 커피에 충분."
+  },
+  {
+    "id": "nike-tech-fleece-topten",
+    "category": "fashion",
+    "original": { "name": "나이키 테크 플리스 셋업", "brand": "Nike", "price": 258000, "image": "🏃" },
+    "dupe": { "name": "에어 플리스 조거 셋업", "brand": "탑텐", "price": 59900, "image": "🏃" },
+    "similarity": 83,
+    "qualityScore": 75,
+    "views": 2900,
+    "description": "슬림핏 플리스 소재와 조거 핏이 매우 유사. 봉제 퀄리티에서 약간 차이."
+  },
+  {
+    "id": "sk2-essence-cosrx",
+    "category": "beauty",
+    "original": { "name": "SK-II 피테라 에센스", "brand": "SK-II", "price": 255000, "image": "✨" },
+    "dupe": { "name": "갈락토미세스 에센스", "brand": "코스알엑스", "price": 16900, "image": "✨" },
+    "similarity": 76,
+    "qualityScore": 77,
+    "views": 3800,
+    "description": "갈락토미세스 발효 여과물 기반으로 성분 유사. 피부결 정돈 효과 검증됨."
+  },
+  {
+    "id": "balenciaga-speed-zara",
+    "category": "fashion",
+    "original": { "name": "발렌시아가 스피드 러너", "brand": "Balenciaga", "price": 1150000, "image": "👟" },
+    "dupe": { "name": "삭스 니트 스니커즈", "brand": "Zara", "price": 59900, "image": "👟" },
+    "similarity": 79,
+    "qualityScore": 65,
+    "views": 2600,
+    "description": "삭스 니트 실루엣이 매우 유사. 쿠셔닝과 내구성에서 차이가 있음."
+  },
+  {
+    "id": "roomba-ecovacs",
+    "category": "electronics",
+    "original": { "name": "아이로봇 룸바 j9+", "brand": "iRobot", "price": 1599000, "image": "🤖" },
+    "dupe": { "name": "디봇 T30 프로", "brand": "에코백스", "price": 699000, "image": "🤖" },
+    "similarity": 82,
+    "qualityScore": 80,
+    "views": 2450,
+    "description": "자동 먼지 비움, 매핑 청소 등 핵심 기능 동일. 물걸레 기능은 에코백스가 우수."
+  },
+  {
+    "id": "le-creuset-neoflam",
+    "category": "furniture",
+    "original": { "name": "르크루제 시그니처 냄비", "brand": "Le Creuset", "price": 520000, "image": "🍲" },
+    "dupe": { "name": "레트로 무수분 냄비", "brand": "네오플램", "price": 49900, "image": "🍲" },
+    "similarity": 76,
+    "qualityScore": 72,
+    "views": 2050,
+    "description": "레트로 디자인과 무수분 조리 기능 유사. 무게는 훨씬 가볍고 관리 편리."
+  },
+  {
+    "id": "thinkpad-gram",
+    "category": "electronics",
+    "original": { "name": "레노버 씽크패드 X1 카본", "brand": "Lenovo", "price": 2890000, "image": "💻" },
+    "dupe": { "name": "LG 그램 14", "brand": "LG", "price": 1590000, "image": "💻" },
+    "similarity": 75,
+    "qualityScore": 78,
+    "views": 1350,
+    "description": "경량 비즈니스 노트북으로 유사 포지셔닝. 배터리 수명은 그램이 우수."
+  },
+  {
+    "id": "diptyque-candle-soohyang",
+    "category": "beauty",
+    "original": { "name": "딥티크 베 캔들", "brand": "Diptyque", "price": 89000, "image": "🕯️" },
+    "dupe": { "name": "소이 캔들", "brand": "수향", "price": 32000, "image": "🕯️" },
+    "similarity": 74,
+    "qualityScore": 76,
+    "views": 1550,
+    "description": "고급 소이왁스 캔들로 향 지속력 유사. 한국적 향 조합이 매력적."
+  },
+  {
+    "id": "north-face-nuptse-nationalgeographic",
+    "category": "fashion",
+    "original": { "name": "노스페이스 눕시 패딩", "brand": "The North Face", "price": 399000, "image": "🧥" },
+    "dupe": { "name": "숏 패딩", "brand": "내셔널지오그래픽", "price": 199000, "image": "🧥" },
+    "similarity": 78,
+    "qualityScore": 74,
+    "views": 3650,
+    "description": "숏 패딩 실루엣과 보온성 유사. 충전재 함량에서 약간 차이."
+  }
+]

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-rose: #F43F5E;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-xl border border-white/20 dark:border-gray-700/30;
+  }
+  .glass-card {
+    @apply glass rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300;
+  }
+  .btn-primary {
+    @apply bg-rose-500 hover:bg-rose-600 text-white font-semibold py-2.5 px-6 rounded-xl transition-all duration-200 active:scale-95;
+  }
+  .btn-secondary {
+    @apply bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 font-semibold py-2.5 px-6 rounded-xl transition-all duration-200;
+  }
+}

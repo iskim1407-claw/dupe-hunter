@@ -1,0 +1,6 @@
+[
+  { "slug": "beauty", "name": "뷰티", "icon": "💄", "description": "스킨케어, 메이크업, 향수 듀프" },
+  { "slug": "fashion", "name": "패션", "icon": "👗", "description": "의류, 신발, 가방, 액세서리 듀프" },
+  { "slug": "electronics", "name": "전자기기", "icon": "🎧", "description": "이어폰, 가전, 디바이스 듀프" },
+  { "slug": "furniture", "name": "가구/리빙", "icon": "🪑", "description": "가구, 인테리어, 생활용품 듀프" }
+]
